@@ -1,0 +1,6 @@
+@HealthTrackAPI_HostAddress = http://localhost:5180
+
+GET {{HealthTrackAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
